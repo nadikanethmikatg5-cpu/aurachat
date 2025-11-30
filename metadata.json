@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AuraChat - AI Companions",
+  "description": "Create and converse with custom AI characters using text or real-time voice. Features a futuristic interface and deep customization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
